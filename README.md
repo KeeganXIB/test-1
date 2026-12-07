@@ -6,3 +6,5 @@ A Vite and React site. The platform should detect `vite` and deploy it as `stati
 - Change `VERSION` in `src/App.jsx` to test a new version and a rollback.
 
 testing deploy
+
+test
