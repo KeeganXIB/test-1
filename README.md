@@ -8,3 +8,5 @@ A Vite and React site. The platform should detect `vite` and deploy it as `stati
 testing deploy
 
 test
+
+test again
